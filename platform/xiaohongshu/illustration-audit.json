@@ -10,216 +10,117 @@
     "xing",
     "yan",
     "xiaomi",
+    "hongling",
+    "jiwuming",
+    "guojuxia",
     "huilan",
+    "duanzhixuanyuan",
     "murongyan",
+    "baimei",
     "baisanniang",
     "baodaren",
     "zhanshiwei",
+    "yinshisan",
     "saidiao",
-    "duzijun"
+    "xiaocui",
+    "duzijun",
+    "simpson",
+    "shiniang",
+    "yidianhong",
+    "liuxingyu",
+    "liuyueyun",
+    "murongzi",
+    "qian",
+    "qianfuren",
+    "xiaoqing",
+    "zhuxiansheng",
+    "douxiansheng",
+    "leilaowu",
+    "housan",
+    "shangguanyundun",
+    "jinyinerlao",
+    "jiwubing",
+    "gongsunwulong",
+    "yuesongtao",
+    "hanjuan",
+    "laohe",
+    "tongboda",
+    "tongshitou",
+    "zhugekongfang",
+    "qingfeng",
+    "luyiming",
+    "zhoudunru",
+    "zhuxiaoyun",
+    "qiuxiaodong",
+    "zhuifeng",
+    "wushouyi",
+    "jiangxiaodao",
+    "guoqiangwei",
+    "nangongcanhua",
+    "mazhuozi",
+    "jinxiangyu",
+    "xiebudong",
+    "lingtengyun",
+    "dufuren",
+    "qijiulaoye",
+    "mobao",
+    "gongzhanglao",
+    "laohong",
+    "xiezhongda"
   ],
-  "nameplateCharacters": [
-    {
-      "id": "hongling",
-      "name": "展红绫"
-    },
-    {
-      "id": "jiwuming",
-      "name": "姬无命"
-    },
-    {
-      "id": "guojuxia",
-      "name": "郭巨侠"
-    },
-    {
-      "id": "duanzhixuanyuan",
-      "name": "大嘴娘 · 断指轩辕"
-    },
-    {
-      "id": "baimei",
-      "name": "白眉"
-    },
-    {
-      "id": "yinshisan",
-      "name": "殷十三"
-    },
-    {
-      "id": "xiaocui",
-      "name": "小翠"
-    },
-    {
-      "id": "simpson",
-      "name": "辛普森"
-    },
-    {
-      "id": "shiniang",
-      "name": "扈十娘"
-    },
-    {
-      "id": "yidianhong",
-      "name": "平谷一点红"
-    },
-    {
-      "id": "liuxingyu",
-      "name": "柳星雨"
-    },
-    {
-      "id": "liuyueyun",
-      "name": "柳月云"
-    },
-    {
-      "id": "murongzi",
-      "name": "慕容子"
-    },
-    {
-      "id": "qian",
-      "name": "钱掌柜"
-    },
-    {
-      "id": "qianfuren",
-      "name": "钱夫人"
-    },
-    {
-      "id": "xiaoqing",
-      "name": "小青"
-    },
-    {
-      "id": "zhuxiansheng",
-      "name": "朱先生"
-    },
-    {
-      "id": "douxiansheng",
-      "name": "窦先生"
-    },
-    {
-      "id": "leilaowu",
-      "name": "雷老五"
-    },
-    {
-      "id": "housan",
-      "name": "侯三"
-    },
-    {
-      "id": "shangguanyundun",
-      "name": "上官云顿"
-    },
-    {
-      "id": "jinyinerlao",
-      "name": "金银二老"
-    },
-    {
-      "id": "jiwubing",
-      "name": "姬无病"
-    },
-    {
-      "id": "gongsunwulong",
-      "name": "公孙乌龙"
-    },
-    {
-      "id": "yuesongtao",
-      "name": "岳松涛"
-    },
-    {
-      "id": "hanjuan",
-      "name": "韩娟"
-    },
-    {
-      "id": "laohe",
-      "name": "老何"
-    },
-    {
-      "id": "tongboda",
-      "name": "佟伯达"
-    },
-    {
-      "id": "tongshitou",
-      "name": "佟石头"
-    },
-    {
-      "id": "zhugekongfang",
-      "name": "诸葛孔方"
-    },
-    {
-      "id": "qingfeng",
-      "name": "清风"
-    },
-    {
-      "id": "luyiming",
-      "name": "陆一鸣"
-    },
-    {
-      "id": "zhoudunru",
-      "name": "周敦儒"
-    },
-    {
-      "id": "zhuxiaoyun",
-      "name": "祝小芸"
-    },
-    {
-      "id": "qiuxiaodong",
-      "name": "邱小冬"
-    },
-    {
-      "id": "zhuifeng",
-      "name": "追风"
-    },
-    {
-      "id": "wushouyi",
-      "name": "吴守义"
-    },
-    {
-      "id": "jiangxiaodao",
-      "name": "江小道"
-    },
-    {
-      "id": "guoqiangwei",
-      "name": "郭蔷薇"
-    },
-    {
-      "id": "nangongcanhua",
-      "name": "南宫残花"
-    },
-    {
-      "id": "mazhuozi",
-      "name": "马卓子"
-    },
-    {
-      "id": "jinxiangyu",
-      "name": "金湘玉"
-    },
-    {
-      "id": "xiebudong",
-      "name": "谢步东"
-    },
-    {
-      "id": "lingtengyun",
-      "name": "凌腾云"
-    },
-    {
-      "id": "dufuren",
-      "name": "杜夫人"
-    },
-    {
-      "id": "qijiulaoye",
-      "name": "七舅姥爷"
-    },
-    {
-      "id": "mobao",
-      "name": "莫小宝"
-    },
-    {
-      "id": "gongzhanglao",
-      "name": "恭长老"
-    },
-    {
-      "id": "laohong",
-      "name": "老洪"
-    },
-    {
-      "id": "xiezhongda",
-      "name": "谢仲达"
-    }
+  "newPortraits": [
+    "hongling",
+    "jiwuming",
+    "guojuxia",
+    "duanzhixuanyuan",
+    "baimei",
+    "yinshisan",
+    "xiaocui",
+    "simpson",
+    "shiniang",
+    "yidianhong",
+    "liuxingyu",
+    "liuyueyun",
+    "murongzi",
+    "qian",
+    "qianfuren",
+    "xiaoqing",
+    "zhuxiansheng",
+    "douxiansheng",
+    "leilaowu",
+    "housan",
+    "shangguanyundun",
+    "jinyinerlao",
+    "jiwubing",
+    "gongsunwulong",
+    "yuesongtao",
+    "hanjuan",
+    "laohe",
+    "tongboda",
+    "tongshitou",
+    "zhugekongfang",
+    "qingfeng",
+    "luyiming",
+    "zhoudunru",
+    "zhuxiaoyun",
+    "qiuxiaodong",
+    "zhuifeng",
+    "wushouyi",
+    "jiangxiaodao",
+    "guoqiangwei",
+    "nangongcanhua",
+    "mazhuozi",
+    "jinxiangyu",
+    "xiebudong",
+    "lingtengyun",
+    "dufuren",
+    "qijiulaoye",
+    "mobao",
+    "gongzhanglao",
+    "laohong",
+    "xiezhongda"
   ],
+  "nameplateCharacters": [],
   "illustratedStories": [
     "guest-mother-emperor",
     "guest-mother-truth",

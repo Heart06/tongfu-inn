@@ -1,5 +1,9 @@
 """Release-only artwork policy. Never mutate the source website's data/assets."""
 import json
+from pathlib import Path
+
+
+PORTRAIT_DIR = Path(__file__).resolve().parent / 'portrait-art'
 
 
 def is_photo(path):
@@ -24,13 +28,18 @@ SCENES = {
 
 
 def prepare_data(data, src, report_path):
-    report = {'illustratedCharacters': [], 'nameplateCharacters': [], 'illustratedStories': [], 'removedPhotoAssets': []}
+    report = {'illustratedCharacters': [], 'newPortraits': [], 'nameplateCharacters': [], 'illustratedStories': [], 'removedPhotoAssets': []}
     for c in data['data/characters.json']:
         candidates = [c.get('image', ''), f"assets/{c['id']}-idle-unified-v03.webp"]
         art = next((p for p in candidates if p and not is_photo(p) and (src / p).is_file()), None)
+        if (PORTRAIT_DIR / f"{c['id']}.webp").is_file():
+            art = f"assets/portrait-art/{c['id']}.webp"
+            report['newPortraits'].append(c['id'])
         if art:
             c['image'] = art
             c['portrait'] = {'image': art, 'alt': c['title'] + ' · 角色插画', 'kind': '角色插画', 'caption': c['title']}
+            if c['id'] == 'jinyinerlao' and art.startswith('assets/portrait-art/'):
+                c['portrait'].update(alt='金银二老 · 情节意象', kind='情节意象', caption='以毒虫与两道身影，表现这场来袭。')
             report['illustratedCharacters'].append(c['id'])
         else:
             c.pop('image', None)

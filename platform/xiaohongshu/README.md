@@ -17,7 +17,7 @@ python platform/xiaohongshu/package.py
 ## 适配内容
 
 - 11 份 JSON 数据内联，脚本打包为经典 IIFE，目标 Chrome 61 / ES2017。
-- 205 张图片保留；透明人物图集不改变尺寸和裁切坐标；较大背景及照片压缩。
+- 小红书版移除真人照片。人物志复用既有人物画，并从 `portrait-art/` 加载新绘插画；透明动作图集不改变尺寸和裁切坐标。详见 [剧照替换记录](PHOTO-REPLACEMENT.md)。
 - 资源统一使用平台标准 `./assets/` 相对路径。media 与 assets 目录均尝试过；assets 的短路径往返复测成功，但连续操作后仍有资源加载失败，尚未解决。
 - 档案使用内部路由状态，不依赖容器 URL/history。
 - 增补 flatMap、fromEntries、replaceChildren、dialog、flex gap、aspect-ratio 等回退。
@@ -27,7 +27,7 @@ python platform/xiaohongshu/package.py
 
 ## 发布资料
 
-名称：同福客栈
+名称：七侠镇往事馆
 
 简介：逛客栈看往事的非官方同人工具
 

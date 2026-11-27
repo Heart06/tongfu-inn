@@ -2,7 +2,7 @@ from pathlib import Path
 import json,re,shutil,subprocess,os,zipfile
 from concurrent.futures import ThreadPoolExecutor
 from PIL import Image
-from illustration_release import is_photo, prepare_data, prepare_js
+from illustration_release import PORTRAIT_DIR, is_photo, prepare_data, prepare_js
 ROOT=Path(__file__).resolve().parents[2]
 HERE=Path(__file__).resolve().parent
 SRC=ROOT/'dist'; OUT=HERE/'build'; TMP=HERE/'tmp'
@@ -30,6 +30,9 @@ with ThreadPoolExecutor(max_workers=6) as ex: sizes=list(ex.map(compress,images)
 print('Images',len(sizes),'bytes',sum(sizes),flush=True)
 data={str(p.relative_to(SRC)):json.loads(p.read_text()) for p in (SRC/'data').glob('*.json')}
 data=prepare_data(data,SRC,HERE/'illustration-audit.json')
+portrait_out=OUT/'assets'/'portrait-art'
+if portrait_out.exists():shutil.rmtree(portrait_out)
+if PORTRAIT_DIR.exists():shutil.copytree(PORTRAIT_DIR,portrait_out)
 (TMP/'offline-data.js').write_text('export const offlineData='+json.dumps(data,ensure_ascii=False,separators=(',',':'))+';\nexport function readPackagedData(path){return Promise.resolve({ok:Object.prototype.hasOwnProperty.call(offlineData,path),json:()=>Promise.resolve(offlineData[path])});}\n')
 for p in SRC.glob('*.js'):
  if p.name=='contact.js':continue
@@ -77,6 +80,7 @@ html=html.replace('<title>同福客栈 · 武林外传线上博物馆</title>','
 html=html.replace('<span class="seal">同福</span><span>同福客栈<small>','<span class="seal">七侠</span><span>七侠镇往事馆<small>')
 html=html.replace('<strong>同福客栈</strong>','<strong>七侠镇往事馆</strong>').replace('<span class="footer-seal" aria-hidden="true">同福</span>','<span class="footer-seal" aria-hidden="true">七侠</span>')
 html=html.replace('同福客栈 · 馆藏手记','七侠镇往事馆 · 馆藏手记')
+html=html.replace('像素场景与原剧剧照，出处见各条目。','像素场景与角色插画。')
 (OUT/'index.html').write_text(html)
 for p in (HERE/'src').glob('*'):shutil.copy2(p,OUT/p.name)
 # Use the platform-recognized assets directory with explicit relative paths.
