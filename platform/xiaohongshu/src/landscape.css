@@ -1,0 +1,57 @@
+/* A landscape canvas in either device orientation. Keep native dialogs modal. */
+html {height:100%;overflow:hidden;background:#171511}
+body.landscape-tool {
+ --stage-w:100vw;--stage-h:100vh;--header-h:52px;--panel-w:48vw;--edge-start:12px;--edge-end:106px;
+ position:absolute;left:0;top:0;width:var(--stage-w);height:var(--stage-h);min-width:0;min-height:0;
+ margin:0;padding:0!important;overflow:hidden;background:#171511;
+}
+@media(orientation:portrait){
+ body.landscape-tool{
+  --stage-w:100vh;--stage-h:100vw;--panel-w:52vh;--edge-start:52px;--edge-end:12px;
+  transform-origin:0 0;transform:translateX(100vw) rotate(90deg);
+ }
+}
+.landscape-tool .mast {position:absolute;top:0;left:0;width:100%;height:var(--header-h)!important;min-height:0!important;box-sizing:border-box;padding:0 var(--edge-end) 0 var(--edge-start)!important;display:flex;justify-content:space-between;flex-wrap:nowrap!important;gap:10px;background:#211b19;z-index:20}
+.landscape-tool .mast .brand {font-size:19px;width:auto!important;white-space:nowrap}
+.landscape-tool .mast nav {display:flex;flex:none;width:auto!important;flex-wrap:nowrap;gap:12px}
+.landscape-tool .mast nav a {margin:0!important;padding:9px 0!important;white-space:nowrap}
+.landscape-tool .brand small,.landscape-tool .seal,.landscape-tool .welcome-copy,.landscape-tool .museum-footer,.landscape-tool .map-tools,.landscape-tool .visit-note,.landscape-tool .orientation-hint,.landscape-tool .map-corner,.landscape-tool .stage-place{display:none!important}
+.landscape-tool>main {box-sizing:border-box;width:100%;height:100%;max-width:none;margin:0;padding:var(--header-h) 0 0!important}
+.landscape-tool .welcome {display:block;position:absolute;left:var(--edge-start);bottom:10px;margin:0;padding:0;border:0;z-index:19;background:none;box-shadow:none;pointer-events:none}
+.landscape-tool #guide:not(.is-floating){pointer-events:auto;margin:0;padding:0;border:0;background:none;box-shadow:none}
+.landscape-tool #guide:not(.is-floating) [data-guide=free]{display:none}
+.landscape-tool #guide:not(.is-floating) button{min-height:36px}
+.landscape-tool .guide.is-floating{width:calc(var(--stage-w) - 26px);bottom:10px}
+.landscape-tool .guide.is-floating .guide-bubble{max-height:calc((var(--stage-h) - 90px)*.37);overflow:auto}
+.landscape-tool .guide.is-floating .guide-details[open]{max-height:calc((var(--stage-h) - 60px)*.6)}
+.landscape-tool .inn-explorer,.landscape-tool .explorer-stage,.landscape-tool .map-wrap,.landscape-tool .scene-viewport{height:100%;min-height:0;margin:0!important;padding:0!important}
+.landscape-tool .scene-viewport{border:0;border-radius:0;background:#171511}
+.landscape-tool .map-scroll {height:100%;max-height:none!important;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.landscape-tool .map {width:calc((var(--stage-h) - var(--header-h))*1.777)!important;max-width:100%!important;min-width:0!important;flex:none;margin:auto}
+.landscape-tool .map-art{display:block;width:100%;height:auto}
+.landscape-tool .scene-chrome{top:8px!important;right:12px!important;bottom:auto!important;visibility:visible!important}
+.landscape-tool .room-minimap{top:8px!important;left:var(--edge-start)!important;width:180px!important}
+.landscape-tool .tm-panel{max-height:calc(var(--stage-h) - 108px)!important;overflow:auto}
+.landscape-tool .scene-chrome .memory-dock .story-bookmark-picker,.landscape-tool[data-room=hall] .scene-chrome .memory-dock .story-bookmark-picker,.landscape-tool .scene-chrome .memory-dock .story-bookmark>div[id$="-reader"]{
+ top:calc(100% + 6px);bottom:auto;max-height:calc(var(--stage-h) - 115px);max-width:calc(var(--stage-w) - 100px);overflow:auto
+}
+.landscape-tool .story-bookmark-list{max-height:calc(var(--stage-h) - 155px)!important}
+.landscape-tool #archive[open] {
+ position:fixed;box-sizing:border-box;top:var(--header-h)!important;left:auto!important;right:0!important;bottom:auto!important;
+ width:var(--panel-w)!important;max-width:none!important;height:calc(var(--stage-h) - var(--header-h))!important;max-height:none!important;
+ margin:0!important;border-radius:0!important;border-width:0 0 0 1px;overflow:auto;animation:none!important;z-index:100
+}
+.landscape-tool #archive::backdrop{background:#0006}
+.landscape-tool .sheet-top {position:sticky;top:0;z-index:3}.landscape-tool .sheet-top>span{display:none}.landscape-tool #close{margin-left:auto}
+.landscape-tool .portrait-layout{display:block}.landscape-tool .portrait-side{padding:14px}
+.landscape-tool .portrait-side .character-photo{width:155px;margin:auto}
+.landscape-tool .portrait-copy,.landscape-tool .sheet-body{padding:16px}
+.landscape-tool .story-note-preview:not([hidden]){grid-template-columns:minmax(70px,35%) 1fr}
+.landscape-tool .story-note-preview canvas{max-width:100%;margin:0}
+@media(orientation:portrait){
+ /* showModal puts the dialog in the top layer, outside the rotated body. */
+ .landscape-tool #archive[open]:not(.dialog-fallback){
+  top:calc(var(--stage-w) - var(--panel-w))!important;left:calc(var(--stage-h) - var(--header-h))!important;
+  right:auto!important;transform:rotate(90deg);transform-origin:0 0
+ }
+}

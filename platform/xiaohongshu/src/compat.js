@@ -8,6 +8,7 @@
  if(!Object.fromEntries)Object.fromEntries=function(entries){return entries.reduce(function(out,pair){out[pair[0]]=pair[1];return out;},{});};
  var dialog=document.getElementById('archive');
  if(typeof dialog.showModal!=='function'){
+  dialog.classList.add('dialog-fallback');
   dialog.showModal=function(){dialog.setAttribute('open','');dialog.open=true;};
   dialog.close=function(){dialog.removeAttribute('open');dialog.open=false;};
   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&dialog.open){e.preventDefault();document.getElementById('close').click();}});

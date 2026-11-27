@@ -45,9 +45,14 @@ for p in SRC.glob('*.js'):
  # ES2017 runtime alternatives.
  s=s.replace('historyStack.at(-2)','historyStack[historyStack.length-2]').replace('historyStack.at(-1)','historyStack[historyStack.length-1]').replace('saved.at(-1)','saved[saved.length-1]')
  s=s.replace("Object.fromEntries(rooms.map(b=>[b.dataset.map,b.querySelector('.tm-name').textContent]))","rooms.reduce((acc,b)=>{acc[b.dataset.map]=b.querySelector('.tm-name').textContent;return acc;},{})")
+ if p.name=='room-minimap.js':
+  s=s.replace("const mobile=matchMedia('(max-width:760px)');", 'const mobile={matches:true};')
  if p.name=='app.js':
   s=s.replace("document.querySelector('#back').onclick=backArchive","document.querySelector('#back').addEventListener('click',backArchive)").replace("document.querySelector('#close').onclick=dismissArchive","document.querySelector('#close').addEventListener('click',dismissArchive)")
   s=s.replace('同福客栈 · 武林外传线上博物馆','七侠镇往事馆 · 武林外传线上博物馆').replace(' · 同福客栈博物馆',' · 七侠镇往事馆')
+  finder=" if(kind==='character'&&!id) initCharacterFinder();"
+  assert finder in s
+  s=s.replace(finder, finder+"\n if(kind==='story'&&id) window.mountStoryNote(panel,lookup(kind,id)||{});")
   s=s.replace('const data={};','let miniRoute="";const data={};')
   s=s.replace('location.hash.slice(1)','miniRoute').replace('if(location.hash)','if(miniRoute)')
   s=s.replace("history.pushState(archiveHistoryState(),'','#'+route)","miniRoute=route")
@@ -71,8 +76,9 @@ for p in SRC.glob('*.css'):
  (OUT/p.name).write_text(s)
 html=(SRC/'index.html').read_text().replace('initial-scale=1"','initial-scale=1, viewport-fit=cover"')
 html=re.sub(r'<script[^>]+src="contact.js"[^>]*></script>','',html)
-html=html.replace('<script type="module" src="app.js"></script>','<script src="compat.js"></script><script src="app.js"></script>')
-html=html.replace('</head>','<link rel="stylesheet" href="mobile.css"></head>')
+html=html.replace('<script type="module" src="app.js"></script>','<script src="compat.js"></script><script src="story-note.js"></script><script src="app.js"></script>')
+html=html.replace('</head>','<link rel="stylesheet" href="mobile.css"><link rel="stylesheet" href="landscape.css"></head>')
+html=html.replace('<body>','<body class="landscape-tool">')
 html=re.sub(r'<div class="footer-connect".*?</div></div>', '<div class="footer-connect"><span>Sarah · 非官方同人创作</span></div></div>',html,flags=re.S)
 html=html.replace('<div class="map-tools">','<p class="orientation-hint">横过来看，客栈更完整</p><div class="map-tools">')
 # Product branding only; story text and the inn's own name remain unchanged.
