@@ -3,3 +3,4 @@ tmp/
 node_modules/
 release/*.zip
 release/*.png
+__pycache__/

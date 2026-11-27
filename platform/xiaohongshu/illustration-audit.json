@@ -1,0 +1,360 @@
+{
+  "illustratedCharacters": [
+    "xiangyu",
+    "zhantang",
+    "furong",
+    "xiucai",
+    "dazui",
+    "xiaobei",
+    "wushuang",
+    "xing",
+    "yan",
+    "xiaomi",
+    "huilan",
+    "murongyan",
+    "baisanniang",
+    "baodaren",
+    "zhanshiwei",
+    "saidiao",
+    "duzijun"
+  ],
+  "nameplateCharacters": [
+    {
+      "id": "hongling",
+      "name": "展红绫"
+    },
+    {
+      "id": "jiwuming",
+      "name": "姬无命"
+    },
+    {
+      "id": "guojuxia",
+      "name": "郭巨侠"
+    },
+    {
+      "id": "duanzhixuanyuan",
+      "name": "大嘴娘 · 断指轩辕"
+    },
+    {
+      "id": "baimei",
+      "name": "白眉"
+    },
+    {
+      "id": "yinshisan",
+      "name": "殷十三"
+    },
+    {
+      "id": "xiaocui",
+      "name": "小翠"
+    },
+    {
+      "id": "simpson",
+      "name": "辛普森"
+    },
+    {
+      "id": "shiniang",
+      "name": "扈十娘"
+    },
+    {
+      "id": "yidianhong",
+      "name": "平谷一点红"
+    },
+    {
+      "id": "liuxingyu",
+      "name": "柳星雨"
+    },
+    {
+      "id": "liuyueyun",
+      "name": "柳月云"
+    },
+    {
+      "id": "murongzi",
+      "name": "慕容子"
+    },
+    {
+      "id": "qian",
+      "name": "钱掌柜"
+    },
+    {
+      "id": "qianfuren",
+      "name": "钱夫人"
+    },
+    {
+      "id": "xiaoqing",
+      "name": "小青"
+    },
+    {
+      "id": "zhuxiansheng",
+      "name": "朱先生"
+    },
+    {
+      "id": "douxiansheng",
+      "name": "窦先生"
+    },
+    {
+      "id": "leilaowu",
+      "name": "雷老五"
+    },
+    {
+      "id": "housan",
+      "name": "侯三"
+    },
+    {
+      "id": "shangguanyundun",
+      "name": "上官云顿"
+    },
+    {
+      "id": "jinyinerlao",
+      "name": "金银二老"
+    },
+    {
+      "id": "jiwubing",
+      "name": "姬无病"
+    },
+    {
+      "id": "gongsunwulong",
+      "name": "公孙乌龙"
+    },
+    {
+      "id": "yuesongtao",
+      "name": "岳松涛"
+    },
+    {
+      "id": "hanjuan",
+      "name": "韩娟"
+    },
+    {
+      "id": "laohe",
+      "name": "老何"
+    },
+    {
+      "id": "tongboda",
+      "name": "佟伯达"
+    },
+    {
+      "id": "tongshitou",
+      "name": "佟石头"
+    },
+    {
+      "id": "zhugekongfang",
+      "name": "诸葛孔方"
+    },
+    {
+      "id": "qingfeng",
+      "name": "清风"
+    },
+    {
+      "id": "luyiming",
+      "name": "陆一鸣"
+    },
+    {
+      "id": "zhoudunru",
+      "name": "周敦儒"
+    },
+    {
+      "id": "zhuxiaoyun",
+      "name": "祝小芸"
+    },
+    {
+      "id": "qiuxiaodong",
+      "name": "邱小冬"
+    },
+    {
+      "id": "zhuifeng",
+      "name": "追风"
+    },
+    {
+      "id": "wushouyi",
+      "name": "吴守义"
+    },
+    {
+      "id": "jiangxiaodao",
+      "name": "江小道"
+    },
+    {
+      "id": "guoqiangwei",
+      "name": "郭蔷薇"
+    },
+    {
+      "id": "nangongcanhua",
+      "name": "南宫残花"
+    },
+    {
+      "id": "mazhuozi",
+      "name": "马卓子"
+    },
+    {
+      "id": "jinxiangyu",
+      "name": "金湘玉"
+    },
+    {
+      "id": "xiebudong",
+      "name": "谢步东"
+    },
+    {
+      "id": "lingtengyun",
+      "name": "凌腾云"
+    },
+    {
+      "id": "dufuren",
+      "name": "杜夫人"
+    },
+    {
+      "id": "qijiulaoye",
+      "name": "七舅姥爷"
+    },
+    {
+      "id": "mobao",
+      "name": "莫小宝"
+    },
+    {
+      "id": "gongzhanglao",
+      "name": "恭长老"
+    },
+    {
+      "id": "laohong",
+      "name": "老洪"
+    },
+    {
+      "id": "xiezhongda",
+      "name": "谢仲达"
+    }
+  ],
+  "illustratedStories": [
+    "guest-mother-emperor",
+    "guest-mother-truth",
+    "arrival",
+    "scholar",
+    "ordinary",
+    "guest-shiniang",
+    "hall-floor-night",
+    "yard-onion-apology",
+    "yard-world-beautiful",
+    "guest-mother-emperor",
+    "guest-mother-truth",
+    "hall-mother-mahjong",
+    "hall-heartvoices",
+    "women-wait-bai",
+    "women-feigned-illness",
+    "yard-onion-apology",
+    "yard-world-beautiful"
+  ],
+  "removedPhotoAssets": [
+    "assets/courtyard-references/07-1302-v68.jpg",
+    "assets/courtyard-references/07-1318-v68.jpg",
+    "assets/courtyard-references/19-1714-v68.jpg",
+    "assets/courtyard-references/19-1750-v68.jpg",
+    "assets/courtyard-references/24-1944-v68.jpg",
+    "assets/courtyard-references/24-1996-v68.jpg",
+    "assets/courtyard-references/41-1008-v68.jpg",
+    "assets/courtyard-references/41-1012-v68.jpg",
+    "assets/courtyard-references/41-1032-v68.jpg",
+    "assets/dazui-costume-reference-01.jpeg",
+    "assets/furong-costume-reference-01.jpeg",
+    "assets/guest-references/baimei-source.jpg",
+    "assets/guest-references/baisanniang-source.jpg",
+    "assets/guest-references/baodaren-source.jpg",
+    "assets/guest-references/duzijun.jpg",
+    "assets/guest-references/huilan.jpg",
+    "assets/guest-references/liuxingyu.jpg",
+    "assets/guest-references/liuyueyun.jpg",
+    "assets/guest-references/murongyan-source.jpg",
+    "assets/guest-references/murongzi-source.jpg",
+    "assets/guest-references/saidiao.jpg",
+    "assets/guest-references/shiniang.jpg",
+    "assets/guest-references/simpson-verified-v02.jpg",
+    "assets/guest-references/yidianhong.jpg",
+    "assets/guest-references/yinshisan-source.jpg",
+    "assets/guest-references/zhanshiwei-source.jpg",
+    "assets/hall-references/arrival-01.jpg",
+    "assets/hall-references/arrival-xhs.webp",
+    "assets/hall-references/episode42-01.webp",
+    "assets/hall-references/episode42-03.webp",
+    "assets/hall-references/episode42-04.webp",
+    "assets/hall-references/ordinary-group.jpg",
+    "assets/hall-references/scholar-01.jpg",
+    "assets/hall-references/scholar-04.jpg",
+    "assets/heartvoices-references/episode61-0010.jpg",
+    "assets/heartvoices-references/episode61-0016.jpg",
+    "assets/heartvoices-references/episode61-0020.jpg",
+    "assets/heartvoices-references/episode61-0026.jpg",
+    "assets/heartvoices-references/episode61-0032.jpg",
+    "assets/heartvoices-references/episode61-0036.jpg",
+    "assets/heartvoices-references/episode61-0046.jpg",
+    "assets/heartvoices-references/episode61-0110.jpg",
+    "assets/heartvoices-references/episode61-wide.jpg",
+    "assets/mother-references/ep04-1056.jpg",
+    "assets/mother-references/ep04-1080.jpg",
+    "assets/mother-references/ep04-1840.jpg",
+    "assets/mother-references/ep04-802.jpg",
+    "assets/portraits-tv/dazui.jpg",
+    "assets/portraits-tv/douxiansheng-v77.jpg",
+    "assets/portraits-tv/dufuren-v77.jpg",
+    "assets/portraits-tv/furong.webp",
+    "assets/portraits-tv/gongsunwulong-v77.jpg",
+    "assets/portraits-tv/gongzhanglao-v77.jpg",
+    "assets/portraits-tv/guojuxia-v77.jpg",
+    "assets/portraits-tv/guoqiangwei-v77.jpg",
+    "assets/portraits-tv/hanjuan-v77.jpg",
+    "assets/portraits-tv/hongling-v77.jpg",
+    "assets/portraits-tv/housan-v77.jpg",
+    "assets/portraits-tv/jiangxiaodao-v77.jpg",
+    "assets/portraits-tv/jinxiangyu-v77.jpg",
+    "assets/portraits-tv/jinyinerlao-v77.jpg",
+    "assets/portraits-tv/jiwubing-v77.jpg",
+    "assets/portraits-tv/jiwuming-v77.jpg",
+    "assets/portraits-tv/laohe-v77.jpg",
+    "assets/portraits-tv/laohong-v77.jpg",
+    "assets/portraits-tv/leilaowu-v77.jpg",
+    "assets/portraits-tv/lingtengyun-v77.jpg",
+    "assets/portraits-tv/luyiming-v77.jpg",
+    "assets/portraits-tv/mazhuozi-v77.jpg",
+    "assets/portraits-tv/mobao-v77.jpg",
+    "assets/portraits-tv/nangongcanhua-v77.jpg",
+    "assets/portraits-tv/qian-v77.jpg",
+    "assets/portraits-tv/qianfuren-v77.jpg",
+    "assets/portraits-tv/qijiulaoye-v77.jpg",
+    "assets/portraits-tv/qingfeng-v77.jpg",
+    "assets/portraits-tv/qiuxiaodong-v77.jpg",
+    "assets/portraits-tv/shangguanyundun-v77.jpg",
+    "assets/portraits-tv/tongboda-v77.jpg",
+    "assets/portraits-tv/tongshitou-v77.jpg",
+    "assets/portraits-tv/wushouyi-v77.jpg",
+    "assets/portraits-tv/wushuang.webp",
+    "assets/portraits-tv/xiangyu.webp",
+    "assets/portraits-tv/xiaobei.webp",
+    "assets/portraits-tv/xiaomi.jpg",
+    "assets/portraits-tv/xiaoqing-v77.jpg",
+    "assets/portraits-tv/xiebudong-v77.jpg",
+    "assets/portraits-tv/xiezhongda-v77.jpg",
+    "assets/portraits-tv/xing.jpg",
+    "assets/portraits-tv/xiucai.webp",
+    "assets/portraits-tv/yan.jpg",
+    "assets/portraits-tv/yuesongtao-v77.jpg",
+    "assets/portraits-tv/zhantang.webp",
+    "assets/portraits-tv/zhoudunru-v77.jpg",
+    "assets/portraits-tv/zhugekongfang-v77.jpg",
+    "assets/portraits-tv/zhuifeng-v77.jpg",
+    "assets/portraits-tv/zhuxiansheng-v77.jpg",
+    "assets/portraits-tv/zhuxiaoyun-v77.jpg",
+    "assets/women-story-references/episode02-0122.jpg",
+    "assets/women-story-references/episode02-0136.jpg",
+    "assets/women-story-references/episode02-0140.jpg",
+    "assets/women-story-references/episode02-0170.jpg",
+    "assets/women-story-references/episode62-1414.jpg",
+    "assets/women-story-references/episode62-1418.jpg",
+    "assets/women-story-references/episode62-1430.jpg",
+    "assets/women-story-references/episode62-1432.jpg",
+    "assets/women-story-references/episode62-1434.jpg",
+    "assets/women-story-references/episode62-1468.jpg",
+    "assets/women-story-references/episode62-1496.jpg",
+    "assets/wushuang-costume-reference-01.jpeg",
+    "assets/xiangyu-costume-reference-01.jpeg",
+    "assets/xiaobei-costume-reference-01.jpeg",
+    "assets/xiaomi-tv-reference-v01.jpg",
+    "assets/xing-costume-reference-01.jpeg",
+    "assets/xiucai-costume-reference-01.jpeg",
+    "assets/yan-costume-reference-01.jpeg",
+    "assets/zhantang-costume-reference-01.jpeg"
+  ]
+}

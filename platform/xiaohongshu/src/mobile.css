@@ -22,3 +22,7 @@ dialog{width:94vw;max-width:1040px;max-height:90vh;overflow:auto}dialog:not([ope
 /* Reserve the native status/capsule area for every modal, including short landscape windows. */
 dialog[open]{top:100px!important;max-height:calc(100vh - 116px)!important}
 @media(orientation:landscape) and (max-height:600px){dialog[open]{top:76px!important;max-height:calc(100vh - 88px)!important}}
+/* Release portraits share a quiet backdrop; never crop a full-body illustration. */
+.portrait-side .character-photo .portrait-photo-frame{background:#e9ddc7}
+.portrait-side .character-photo img.character-art{object-fit:contain;padding:12px;box-sizing:border-box;background:transparent;image-rendering:pixelated}
+.directory img.character-thumb{object-fit:contain;background:#e9ddc7;image-rendering:pixelated}

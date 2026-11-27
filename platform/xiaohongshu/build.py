@@ -2,6 +2,7 @@ from pathlib import Path
 import json,re,shutil,subprocess,os,zipfile
 from concurrent.futures import ThreadPoolExecutor
 from PIL import Image
+from illustration_release import is_photo, prepare_data, prepare_js
 ROOT=Path(__file__).resolve().parents[2]
 HERE=Path(__file__).resolve().parent
 SRC=ROOT/'dist'; OUT=HERE/'build'; TMP=HERE/'tmp'
@@ -21,14 +22,18 @@ def compress(p):
  else:
   im=im.convert('RGB');im.thumbnail((960,960));im.save(out,'JPEG',quality=72,optimize=True)
  return out.stat().st_size
-images=[p for p in (SRC/'assets').rglob('*') if p.is_file()]
+# Clear retired photos even when rebuilding over an older release.
+for p in (OUT/'assets').rglob('*'):
+ if p.is_file() and is_photo(p):p.unlink()
+images=[p for p in (SRC/'assets').rglob('*') if p.is_file() and not is_photo(p)]
 with ThreadPoolExecutor(max_workers=6) as ex: sizes=list(ex.map(compress,images))
 print('Images',len(sizes),'bytes',sum(sizes),flush=True)
 data={str(p.relative_to(SRC)):json.loads(p.read_text()) for p in (SRC/'data').glob('*.json')}
+data=prepare_data(data,SRC,HERE/'illustration-audit.json')
 (TMP/'offline-data.js').write_text('export const offlineData='+json.dumps(data,ensure_ascii=False,separators=(',',':'))+';\nexport function readPackagedData(path){return Promise.resolve({ok:Object.prototype.hasOwnProperty.call(offlineData,path),json:()=>Promise.resolve(offlineData[path])});}\n')
 for p in SRC.glob('*.js'):
  if p.name=='contact.js':continue
- s=p.read_text()
+ s=prepare_js(p.read_text())
  if 'fetch(' in s:s="import {readPackagedData} from './offline-data.js';\n"+s.replace('fetch(', 'readPackagedData(')
  # Sources remain identifiable, but are not outward navigation in the container.
  s=s.replace('target="_blank" rel="noopener noreferrer"','')
